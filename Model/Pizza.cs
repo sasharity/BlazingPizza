@@ -1,5 +1,6 @@
 ﻿using System.Collections.Generic;
 using System.Linq;
+using System.Globalization;
 
 namespace BlazingPizza
 {
@@ -36,7 +37,8 @@ namespace BlazingPizza
 
         public string GetFormattedTotalPrice()
         {
-            return GetTotalPrice().ToString("0.00");
+            return $"₦{GetTotalPrice():N2}";
+
         }
     }
 }
